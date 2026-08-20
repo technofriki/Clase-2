@@ -2,27 +2,28 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="Clase 2" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clase 2</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
         <h1>TechFest 2026</h1>
         <p>El encuentro tecnológico para estudiantes y programadores.</p>
         <nav>
-            <a href= #evento>Evento</a>
-            <a href= #cronograma>Cronograma</a>
-            <a href= #inscripcion>Inscripción</a>
+            <a href= "#evento">Evento</a>
+            <a href= "#cronograma">Cronograma</a>
+            <a href= "#inscripcion">Inscripción</a>
         </nav>
     </header>
 
     <main>
 
         <section id = "evento">
-            <h2>Sobe el evento</h2>
+            <h2>Sobre el evento</h2>
 
             <figure>
-                <img src="Images/Foto.png" alt="Imagen del evento TechFest 2026">
+                <img src="Images/Foto.png" alt="Imagen del evento TechFest 2026" width="580">
             </figure>
             <p>TechFest 2026 es un evento destinado a estudiantes, programadores y personas interesadas en la tecnología.</p>
             <p>Durante el evento se realizarán charlas sobre desarrollo web, programación e inteligencia artificial.</p>
@@ -37,9 +38,7 @@
         
         <section id = "cronograma">
             <h2>Cronograma</h2>
-            <p>El cronograma del evento incluye conferencias, talleres y actividades interactivas.</p>
             
-
             <table>
                 <thead>
                     <tr>
@@ -90,49 +89,65 @@
             
             <form>
                 <fieldset>
-                    <label for="nombre"> Nombre</label>
+                    <label for="nombre"> Nombre:</label>
+                    <br>
                     <input type="text" id="nombre" name="nombre">
                     <br>
 
-                    <label for="apellido"> Apellido</label>
+                    <label for="apellido"> Apellido:</label>
+                    <br>
                     <input type="text" id="apellido" name="apellido">
                     <br>
 
-                    <label for="email"> Email</label>
+                    <label for="email"> Email:</label>
+                    <br>
                     <input type="text" id="email" name="email">
                     <br>
 
-                    <label for="fecha de nacimiento"> Fecha de nacimiento:</label>
-                    <input type="date" placeholder="dd/mm/aaaa" name="fecha de nacimiento">
+                    <label for="fechadenacimiento"> Fecha de nacimiento:</label>
+                    <br>
+                    <input type="date" placeholder="dd/mm/aaaa" name="fechadenacimiento">
                     <br>
 
-                    <label for="tipo de entrada"> Tipo de entrada:</label>
-                    <select id="tipo de entrada" name = "tipo de entrada">
+                    <label for="tipodeentrada"> Tipo de entrada:</label>
+                    <br>
+                    <select id="tipodeentrada" name = "tipodeentrada">
                         <option value="general">General</option>
                         <option value="estudiante">Estudiante</option>
                         <option value="vip">Vip</option>
                     </select>
                     <br>
 
-                    <p>Modalidad:</p>
+                    <h3>Modalidad:</h3>
                     <input type="radio" id="presencial" name="modalidad" value ="presencial">
                     <label for="presencial">Presencial</label>
 
                     <input type="radio" id="virtual" name="modalidad" value="virtual">
                     <label for="virtual">Virtual</label>
                 
-                    <p>Intereses:</p>
+                    <h4>Intereses:</h4>
                     <input type="checkbox" name="intereses" id="desarrollo web">
                     <label for="desarrollo web">Desarrollo Web</label>
+                    <br>
 
                     <input type="checkbox" name="intereses" id="inteligencia artificial">
                     <label for="inteligencia artificial">Inteligencia Artificial</label>
+                    <br>
 
                     <input type="checkbox" name="intereses" id="programacion">
                     <label for="programacion">Programación</label>
+                    <br>
+                    <br>
 
                     <label for="comentarios">Comentarios:</label>
-                    input:
+                    <br>
+                    <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea>
+                    <br>
+
+                    <input type="checkbox" name="acepto" id="acepto">
+                    <label for="acepto">Acepto los términos y condiciones</label>
+
+                    <button type="submit">Inscribirme</button>
 
                 </fieldset>
 

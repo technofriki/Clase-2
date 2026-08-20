@@ -1,0 +1,151 @@
+/* ======HEADER======*/
+
+header{
+    background-color:#2563EB;
+    width: auto;
+    padding: 80px;
+    padding-top: auto;
+}
+
+header h1{
+    color:white;
+    text-align:center;
+    font-size: 50px;
+    font-family: arial;
+}
+
+header p{
+    color:white;
+    text-align:center;
+    font-size: 30px;
+    font-family: arial;
+}
+
+header nav{
+    text-align:center;
+}
+header nav a{
+    color: white;
+    font-size: 30px;
+    font-family: arial;
+    padding: 15px 40px 15px 40px;
+    border: 3px solid white;
+    margin-inline: 20px;
+    text-decoration: none;
+}
+
+/* ======MAIN======*/
+body{
+    background-color: grey;
+    margin: 0;
+}
+section{
+    background-color: white;
+    width: 80%;
+    margin: 5% auto;
+    border: 2px solid lightgray;
+    padding: 50px;
+
+}
+
+/* ======EVENTO======*/
+
+#evento h2{
+    color: #2563EB;
+    font-size: 35px;
+    font-family: arial;
+}
+#evento figure img{
+    border: 5px solid #2563EB;
+}
+
+#evento p{
+    color: black;
+    font-family: arial;
+    font-size: 29px;
+}
+#evento h3{
+    color: black;
+    font-family: arial;
+    font-size: 32px;
+}
+
+/* ======CRONOGRAMA======*/
+
+#cronograma h2{
+    color: #2563EB;
+    font-size: 35px;
+    font-family: arial;
+}
+
+#cronograma table{
+    border-collapse: collapse;
+}
+#cronograma th{
+    color: white;
+    font-family: arial;
+    font-size: 30px;
+    background-color: #2563EB;
+    border: 2px solid black;
+    padding: 20px
+}
+#cronograma td{
+    color: black;
+    font-family: arial;
+    font-size: 30px;
+    border: 2px solid black;
+    padding: 20px 70px 20px 20px;
+}
+
+
+/* ======INSCRIPCION======*/
+
+
+#inscripcion h2{
+    color: #2563EB;
+    font-size: 35px;
+    font-family: arial;
+}
+
+#inscripcion form{
+    background-color: lightgrey;
+    font-family: arial;
+    font-size: 25px;
+}
+ #inscripcion input[type="checkbox"], #inscripcion input[type="radio"]{
+    accent-color: #2563EB;
+     margin-left: 40px;
+ }
+ #inscripcion label, #inscripcion h3, #inscripcion h4{
+    margin-left: 4%;
+ }
+
+ 
+
+ #inscripcion input[type="text"], #inscripcion input[type="email"]{
+    width: 850px;
+    padding: 20px;
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto 15px auto;
+ }
+ #inscripcion input[type="date"]{
+    width: 850px;
+    padding: 20px;
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto 15px auto;
+    font-family: arial;
+    font-size: 20px;
+ }
+#inscripcion select{
+    width: 896px;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid black;
+    display: block;
+    margin: 0 auto 15px auto;
+    font-family: arial;
+    font-size: 20px;
+ }
+
