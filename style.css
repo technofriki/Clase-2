@@ -36,7 +36,7 @@ header nav a{
 
 /* ======MAIN======*/
 body{
-    background-color: grey;
+    background-color: #EEEEEE;
     margin: 0;
 }
 section{
@@ -80,6 +80,7 @@ section{
 
 #cronograma table{
     border-collapse: collapse;
+    margin: 0% auto;
 }
 #cronograma th{
     color: white;
@@ -108,7 +109,7 @@ section{
 }
 
 #inscripcion form{
-    background-color: lightgrey;
+    background-color: #F9F9F9;
     font-family: arial;
     font-size: 25px;
 }
@@ -149,3 +150,34 @@ section{
     font-size: 20px;
  }
 
+ #inscripcion button{
+    background-color: #2563EB;
+    color: white;
+    border: none;
+    padding: 4%;
+    border-radius: 50% 50% 50% 50%;
+    font-size: 30px;
+ }
+
+
+
+ /* Footer */
+
+footer{
+    background-color: black;
+    width: auto;
+    padding: 60px;
+    padding-bottom: auto;
+}
+footer p{
+    text-align: center;
+    font-family: Arial;
+    color: white;
+}
+footer nav{
+    text-align: center;
+}
+footer nav a{
+    font-family: Arial;
+    color: white;
+}
